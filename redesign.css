@@ -242,3 +242,6 @@ dialog#numbers .number-section h3{display:block;font-size:11px;letter-spacing:.2
  #catalog-back{left:auto!important;right:0!important;justify-content:flex-end!important}
  #collection-entry-back{left:auto!important;right:12px!important;justify-content:flex-end!important}
 }
+
+/* Mobile dialog focus must not paint a ring around the close control. */
+@media(max-width:760px){#index-dialog .ix-close:focus{outline:none;box-shadow:none;-webkit-tap-highlight-color:transparent}}
