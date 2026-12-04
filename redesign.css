@@ -245,3 +245,6 @@ dialog#numbers .number-section h3{display:block;font-size:11px;letter-spacing:.2
 
 /* Mobile dialog focus must not paint a ring around the close control. */
 @media(max-width:760px){#index-dialog .ix-close:focus{outline:none;box-shadow:none;-webkit-tap-highlight-color:transparent}}
+
+/* Mobile-only horizontal spacing; keep the bar and control heights. */
+@media(max-width:760px){body[data-presentation=list][data-entry-site=cards][data-menu-open] #collection-header #classification [data-sort=marking]{padding-inline:10px}}
