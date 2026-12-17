@@ -67,11 +67,11 @@ body[data-entry-home=true] #collection-entry .collection-choice-title::before{co
 body[data-entry-home=true] .entry-card-ko{display:block;text-align:left;margin-top:10px;font-size:12.5px;letter-spacing:0;color:var(--mute)}
 body[data-entry-home=true] .entry-card-ko .ko-tail{font-style:normal}
 body[data-entry-home=true] .entry-card-count{justify-self:end;margin:0!important;text-align:right;font-family:'Collection Entry Serif',Georgia,serif;font-size:14px;letter-spacing:.06em;color:var(--gold);white-space:nowrap}
-body[data-entry-home=true] .entry-card-art{position:absolute;top:50%;right:clamp(126px,15.5vw,182px);height:72%;width:auto;aspect-ratio:5/7;object-fit:contain;max-width:none;border-radius:5px;box-shadow:0 20px 32px -20px rgba(58,45,28,.4);transform:translateY(-50%) rotate(6deg);transition:transform .45s cubic-bezier(.2,.8,.3,1),opacity .45s}
-body[data-entry-home=true] .entry-card-art.back{right:clamp(182px,21.5vw,252px);opacity:1;transform:translateY(-50%) rotate(-6deg)}
+body[data-entry-home=true] .entry-card-art{opacity:.85;position:absolute;top:50%;right:clamp(126px,15.5vw,182px);height:72%;width:auto;aspect-ratio:5/7;object-fit:contain;max-width:none;border-radius:5px;box-shadow:0 20px 32px -20px rgba(58,45,28,.4);transform:translateY(-50%) rotate(6deg);transition:transform .45s cubic-bezier(.2,.8,.3,1),opacity .45s}
+body[data-entry-home=true] .entry-card-art.back{right:clamp(182px,21.5vw,252px);transform:translateY(-50%) rotate(-6deg)}
 body[data-entry-home=true] #collection-entry .collection-choice:hover{border-color:#c8b48c;background:linear-gradient(118deg,var(--paper-2),#efe7d8)}
 body[data-entry-home=true] #collection-entry .collection-choice:hover .entry-card-art{transform:translateY(-50%) rotate(3deg)}
-body[data-entry-home=true] #collection-entry .collection-choice:hover .entry-card-art.back{opacity:1;transform:translateY(-50%) rotate(-3deg)}
+body[data-entry-home=true] #collection-entry .collection-choice:hover .entry-card-art.back{transform:translateY(-50%) rotate(-3deg)}
 body[data-entry-home=true] #collection-entry .collection-choice:hover .collection-choice-title{color:var(--ink-2)!important}
 
 @media(max-width:760px){
