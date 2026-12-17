@@ -47,7 +47,10 @@
    const count=document.createElement('span');count.className='entry-card-count';count.textContent=meta.note();
    button.prepend(no);
    bodyWrap.append(title,ko);
-   button.append(bodyWrap,count,deck(meta.back,'entry-card-art back'),deck(meta.art,'entry-card-art'));
+   const pair=document.createElement('span');
+   pair.className='entry-card-pair';
+   pair.append(deck(meta.back,'entry-card-art back'),deck(meta.art,'entry-card-art'));
+   button.append(bodyWrap,count,pair);
   });
  }
  if(entry){decorate();new MutationObserver(decorate).observe(entry,{childList:true});}
